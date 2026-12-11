@@ -1,0 +1,75 @@
+<h1 id="semester-recap">Semester Recap</h1>
+<h2 id="first-exam">First, Exam</h2>
+<ul>
+<li>Presentaitons Next Wednesday</li>
+<li>Pre-presentation material due next Tuesday, end of day</li>
+<li>Final project turn in also next Tuesdya</li>
+</ul>
+<h2 id="actual-semester-recap">Actual Semester Recap</h2>
+<p>What did we cover this semester?</p>
+<ul>
+<li>Converting between different numerical bases.</li>
+<li>What an LLM is and how to use it.</li>
+<li>How to use github / the github workflow.</li>
+<li>Using the Linux command line.</li>
+<li>Boolean logic, circuits, including in Luanti</li>
+<li>How to set up a virtual server</li>
+</ul>
+<p>All in support of an overall picture of what computers are, what
+they’re good for, and how to use them.</p>
+<ul>
+<li>Modern computers are digital devices that store and transform data.
+<ul>
+<li>Modern computers store data in binary (bits and bytes)
+<ul>
+<li>To be ultra-pedantic, bytes are not necessarily 8 bits and the word
+for 8 bits is an octet. But usually (almost always) a byte is 8
+bits.</li>
+</ul></li>
+<li>Data is information in a storable form</li>
+</ul></li>
+</ul>
+<p>A bit:</p>
+<ul>
+<li>Is a binary digit.</li>
+<li>Can represent one of two possible values: on/off, 0/1,
+true/false.</li>
+</ul>
+<p>A byte:</p>
+<ul>
+<li>Typically 8 bits. (It’s 8 bits, don’t get too confused)</li>
+<li>That means it can distinguish 256 values (2^k, where k is the number
+of bits).
+<ul>
+<li>That’s an unsigned integer from 0 to 255.</li>
+<li>If we store a signed integer: -128 to 127
+<ul>
+<li>We use two’s complement representation
+<ul>
+<li>A positive number has an initial zero bit, and is stored like an
+unsigned number otherwise.</li>
+<li>A negative number has an initial one bit. To get the negative value,
+we flip all the bits and add one.</li>
+</ul></li>
+</ul></li>
+</ul></li>
+</ul>
+<p>Numbers:</p>
+<ul>
+<li>Common integer sizes: 8, 16, 32, 64 bits.</li>
+<li>Common floating point sizes: 32 bit is single precision, 64 bit is
+double precision
+<ul>
+<li>astronomical / atomic physics calculations might want 128-bit quad
+precision</li>
+<li>for machine learning, 16, 8, and even 4 bit floating point numbers
+see use</li>
+</ul></li>
+</ul>
+<p>Text:</p>
+<ul>
+<li>Characters are basically numbers: 97 is ‘a’</li>
+<li>So a string of characters is a list of numbers.</li>
+<li>We can assign meaning to elements in a text document and create
+marked up text.</li>
+</ul>
